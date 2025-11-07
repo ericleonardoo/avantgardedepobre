@@ -1,0 +1,11 @@
+Model Information:
+* title:	2022 Mercedes-Benz AMG SL63
+* source:	https://sketchfab.com/3d-models/2022-mercedes-benz-amg-sl63-7c2ae50515194576aec6e5670c8a1229
+* author:	OUTPISTON (https://sketchfab.com/outpiston)
+
+Model License:
+* license type:	CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
+* requirements:	Author must be credited. No commercial use. Modified versions must have the same license.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "2022 Mercedes-Benz AMG SL63" (https://sketchfab.com/3d-models/2022-mercedes-benz-amg-sl63-7c2ae50515194576aec6e5670c8a1229) by OUTPISTON (https://sketchfab.com/outpiston) licensed under CC-BY-NC-SA-4.0 (http://creativecommons.org/licenses/by-nc-sa/4.0/)
